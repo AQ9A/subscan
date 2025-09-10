@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SubScan Pro
+Comment=Cross-platform subdomain enumeration tool
+Exec=python3 /home/f/Desktop/subs/subscan_pro.py
+Icon=/home/f/Desktop/subs/icon.png
+Path=/home/f/Desktop/subs
+Terminal=false
+StartupNotify=true
+Categories=Network;Security;Development;
+Keywords=subdomain;enumeration;security;network;scanning;
+MimeType=
+StartupWMClass=SubScan Pro
